@@ -24,14 +24,17 @@ function formatTimestamp(ts) {
     else if (typeof ts === "number") date = new Date(ts);
     else date = new Date(ts);
 
-    const day = date.getDate();
-    const monthNames = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
-    const month = monthNames[date.getMonth()];
-    const year = date.getFullYear();
+    // Konversi ke WIB (UTC+7)
+    const wibDate = new Date(date.getTime() + (7 * 60 * 60 * 1000));
     
-    const hours = String(date.getHours()).padStart(2, '0');
-    const minutes = String(date.getMinutes()).padStart(2, '0');
-    const seconds = String(date.getSeconds()).padStart(2, '0');
+    const day = wibDate.getUTCDate();
+    const monthNames = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
+    const month = monthNames[wibDate.getUTCMonth()];
+    const year = wibDate.getUTCFullYear();
+    
+    const hours = String(wibDate.getUTCHours()).padStart(2, '0');
+    const minutes = String(wibDate.getUTCMinutes()).padStart(2, '0');
+    const seconds = String(wibDate.getUTCSeconds()).padStart(2, '0');
     
     return `${day} ${month} ${year} | ${hours}:${minutes}.${seconds} WIB`;
   } catch {
