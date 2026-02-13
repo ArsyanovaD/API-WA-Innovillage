@@ -1,0 +1,13 @@
+name: WhatsApp Marine Update
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'  # Setiap 30 menit
+  workflow_dispatch:  # Bisa trigger manual di GitHub
+
+jobs:
+  send-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hit Vercel Endpoint
+        run: curl "https://wa-bot-beta-lime.vercel.app/api/send-marine-update"
