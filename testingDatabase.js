@@ -146,10 +146,5 @@ async function main() {
   console.log("Response:", result);
 }
 
-console.log("🚀 Bot WhatsApp Marine Data aktif");
+console.log("🚀 Mengirim update kondisi laut...");
 main();
-
-setInterval(() => {
-  console.log("\n🔄 Update berikutnya:", new Date().toLocaleString("id-ID"));
-  main();
-}, 30 * 60 * 1000);
