@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Hit Vercel Endpoint
-        run: curl "https://wa-bot-beta-lime.vercel.app/api/send-marine-update"
+        run: curl "https://wa-bot-innovillage.vercel.app/api/send-marine-update"
