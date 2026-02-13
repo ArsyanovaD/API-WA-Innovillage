@@ -1,0 +1,14 @@
+{
+  "name": "whatsapp-marine-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp untuk informasi kondisi laut",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.x"
+  }
+}

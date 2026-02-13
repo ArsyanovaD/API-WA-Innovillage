@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/send-marine-update",
+      "schedule": "*/30 * * * *"
+    }
+  ]
+}
